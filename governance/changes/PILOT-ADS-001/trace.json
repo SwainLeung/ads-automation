@@ -1,0 +1,17 @@
+{
+  "schema_version": "vibe-delivery-trace@1.0.0",
+  "change_id": "PILOT-ADS-001",
+  "links": [
+    {
+      "req": "REQ-001",
+      "task": "TASK-01",
+      "files": [
+        "src/ads_automation/main.py"
+      ],
+      "tests": [
+        "test_duplicate_inventory_sku_is_rejected"
+      ],
+      "status": "covered"
+    }
+  ]
+}

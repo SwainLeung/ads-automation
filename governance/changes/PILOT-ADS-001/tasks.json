@@ -1,0 +1,17 @@
+{
+  "schema_version": "vibe-delivery-tasks@1.0.0",
+  "change_id": "PILOT-ADS-001",
+  "tasks": [
+    {
+      "id": "TASK-01",
+      "req": "REQ-001",
+      "title": "validate 拒绝重复 inventory SKU",
+      "files": [
+        "src/ads_automation/main.py",
+        "tests/test_engine.py"
+      ],
+      "test": "test_duplicate_inventory_sku_is_rejected",
+      "depends_on": []
+    }
+  ]
+}

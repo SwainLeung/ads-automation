@@ -49,6 +49,13 @@ def validate(reports):
         if not rows: errors.append(f"{name}: empty") ; continue
         missing=fields-set().union(*(set(r) for r in rows))
         if missing: errors.append(f"{name}: missing columns {', '.join(sorted(missing))}")
+        if name=="inventory":
+            seen=set(); duplicates=set()
+            for row in rows:
+                sku=str(row.get("sku","")).strip()
+                if sku and sku in seen: duplicates.add(sku)
+                if sku: seen.add(sku)
+            if duplicates: errors.append(f"{name}: duplicate sku {', '.join(sorted(duplicates))}")
         for n,r in enumerate(rows,1):
             if r.get("date"):
                 try: day(r["date"])
