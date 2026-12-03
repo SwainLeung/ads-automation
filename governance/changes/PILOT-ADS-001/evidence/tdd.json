@@ -9,13 +9,13 @@
       "red": {
         "at": "2026-12-03T03:20:43.766978Z",
         "exit_code": 1,
-        "test_sha256": "2c27d32330d3906f219fb2c747790475c2ab55d26560c064bcdb2f2c1a656289",
+        "test_sha256": "92b11a5c63ab854df372fbabc6deca7c02120e6ae59f8c2da8b213f3b176ee78",
         "output_sha256": "f3780e341590b021cb9fac2d64ea435217896d984ecfce753e3d707fa5cb55ed"
       },
       "green": {
         "at": "2026-12-03T03:20:48.295752Z",
         "exit_code": 0,
-        "test_sha256": "2c27d32330d3906f219fb2c747790475c2ab55d26560c064bcdb2f2c1a656289",
+        "test_sha256": "92b11a5c63ab854df372fbabc6deca7c02120e6ae59f8c2da8b213f3b176ee78",
         "output_sha256": "12a564fe7afe48396e21ad287ff95d7d1ce6f567a0591113252a14f5ffa113e4"
       }
     }
