@@ -1,0 +1,24 @@
+{
+  "schema_version": "vibe-delivery-ddd@1.0.0",
+  "bounded_context": "ads.engine",
+  "contexts": [
+    {
+      "name": "ads.engine.validation",
+      "responsibility": "输入报告的结构与唯一性校验"
+    },
+    {
+      "name": "ads.engine.planning",
+      "responsibility": "基于校验后的数据生成 DRY_RUN 动作"
+    }
+  ],
+  "language": {
+    "库存快照": "同一 SKU 在某日期的库存状态行",
+    "重复 SKU": "同一份 reports 中出现多行相同 sku",
+    "熔断": "库存不足时暂停广告组"
+  },
+  "invariants": [
+    "同一 SKU 不得有多行库存快照",
+    "校验失败不得进入 plan",
+    "动作始终 DRY_RUN"
+  ]
+}

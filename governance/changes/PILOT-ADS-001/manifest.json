@@ -1,0 +1,16 @@
+{
+  "schema_version": "vibe-delivery-change@1.0.0",
+  "id": "PILOT-ADS-001",
+  "title": "校验重复库存 SKU",
+  "owner": "ads-automation",
+  "declared_tier": "T1",
+  "tier_reason": "单一校验函数，无投放/资金写入，默认 DRY_RUN",
+  "signals": [],
+  "diff_lines": 12,
+  "files": [
+    "src/ads_automation/main.py",
+    "tests/test_engine.py"
+  ],
+  "known_gaps": [],
+  "created_at": "2026-12-03T03:19:00Z"
+}

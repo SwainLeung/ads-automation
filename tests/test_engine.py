@@ -40,4 +40,11 @@ class EngineTests(unittest.TestCase):
       result=json.loads((root/"out"/"2026-05-01"/"schedule_scale.json").read_text(encoding="utf-8"))
       self.assertEqual((result[0]["action"],result[0]["after"]["ratio"]),("SCALE_BIDS",.3))
 
+  def test_duplicate_inventory_sku_is_rejected(self):
+    base={"date":"2026-05-01","campaign":"c","sku":"s","impression":1,"click":0,"spend":0,"sales":0,"order":0}
+    term={k:v for k,v in base.items() if k!="sku"}; term["search_term"]="x"; term["sku"]="s"
+    reports={"advertised_product":[base],"search_term":[term],"inventory":[{"sku":"s","status":"2","available":10},{"sku":"s","status":"0","available":0}]}
+    errors=engine.validate(reports)
+    self.assertTrue(any("duplicate" in e.lower() for e in errors), errors)
+
 if __name__=="__main__": unittest.main()

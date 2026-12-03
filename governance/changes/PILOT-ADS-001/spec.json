@@ -1,0 +1,36 @@
+{
+  "schema_version": "vibe-delivery-spec@1.0.0",
+  "spec_version": "1.0.0",
+  "level": "L2",
+  "change_id": "PILOT-ADS-001",
+  "intent": "同一 SKU 出现多行库存快照时，validate 必须报错，避免 plan 静默采用最后一行导致错误暂停。",
+  "scope": [
+    "engine.validate 对 inventory 的重复 SKU 检查"
+  ],
+  "non_goals": [
+    "不改变 plan 的库存规则",
+    "不改变 R10 阈值",
+    "不引入新配置项"
+  ],
+  "acceptance": [
+    "重复 sku 返回包含 duplicate 的错误",
+    "唯一 sku 仍通过"
+  ],
+  "nfr": [
+    "纯校验，无 IO",
+    "错误信息可定位 sku"
+  ],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "story": "作为投放维护者，我要在规划前发现重复库存快照，而不是被最后一行静默覆盖",
+      "acceptance": [
+        "inventory 含重复 sku 时 validate 返回 duplicate 错误"
+      ],
+      "edge_cases": [
+        "空 sku 不计入重复",
+        "唯一 sku 不报错"
+      ]
+    }
+  ]
+}
