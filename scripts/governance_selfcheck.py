@@ -19,7 +19,8 @@ def load(path: Path):
 
 
 def sha(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    # Normalize line endings so Windows CRLF and Linux LF produce the same evidence hash.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def parse_time(value: str) -> datetime:
