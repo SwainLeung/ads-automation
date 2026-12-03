@@ -1,0 +1,1291 @@
+{
+  "generated_at": "2026-11-04T08:57:37.644999+00:00",
+  "run": "2026-11-02",
+  "validation": {
+    "today": "2026-11-02",
+    "as_of_date": "2026-10-26",
+    "window": "2026-09-26..2026-10-26",
+    "report_rows": {
+      "advertised_product": 93,
+      "search_term": 155,
+      "placement": 31,
+      "inventory": 4
+    },
+    "alerts": [
+      "R01 CTR target drift: actual=0.33%, target=1.50%; approval required to recalibrate",
+      "R01 CVR target drift: actual=18.82%, target=10.00%; approval required to recalibrate",
+      "R02 low CTR: listing / price review required; no automated listing change"
+    ]
+  },
+  "summary": {
+    "total": 16,
+    "by_rule": {
+      "R10": 2,
+      "R03": 2,
+      "R04": 2,
+      "R11": 4,
+      "R12": 1,
+      "R06": 1,
+      "R07": 1,
+      "R08": 3
+    },
+    "by_status": {
+      "PENDING_REVIEW": 7,
+      "PENDING_APPROVAL": 2,
+      "REJECTED": 7
+    },
+    "by_priority": {
+      "P0": 2,
+      "P1": 5,
+      "P2": 4,
+      "P3": 5
+    }
+  },
+  "actions": [
+    {
+      "action_id": "5da8f513-432e-4b9a-bf20-be30d7578c39",
+      "idempotency_key": "sha256:078a4c4711a0639bae7bd6e2f31debb721ef5fcad40d15051ccddc8a74fa5be0",
+      "rule_id": "R10",
+      "priority": "P0",
+      "entity": {
+        "level": "sku",
+        "sku": "DEMO-OOS"
+      },
+      "action": "PAUSE_ADGROUP",
+      "before": null,
+      "after": {
+        "paused": true
+      },
+      "evidence": {
+        "dos": 0.0,
+        "status": "0"
+      },
+      "rationale": "库存熔断",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "699ae826-5181-4ec1-b96a-e86dad60ceff",
+      "idempotency_key": "sha256:3e12f3979659e630238f2be024fa374b2c1113d39bf56eee74590b5b7b717a5a",
+      "rule_id": "R10",
+      "priority": "P0",
+      "entity": {
+        "level": "sku",
+        "sku": "DEMO-LOW"
+      },
+      "action": "BID_ADJUST",
+      "before": null,
+      "after": {
+        "delta": -0.15
+      },
+      "evidence": {
+        "dos": 18.0,
+        "status": "1"
+      },
+      "rationale": "低库存，降低出价",
+      "guardrails": {
+        "GD-1": "TRUNCATE"
+      },
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "fa9a8135-ebb0-48ad-b98c-80d028fc8135",
+      "idempotency_key": "sha256:76faa24ccf24b6c3f64e69a86699db78b0cd9e4a847d7028349015b97552f9e5",
+      "rule_id": "R03",
+      "priority": "P1",
+      "entity": {
+        "level": "campaign",
+        "campaign": "SP-Demo-OOS",
+        "sku": "DEMO-OOS"
+      },
+      "action": "PAUSE_TARGETING",
+      "before": null,
+      "after": {
+        "paused": true
+      },
+      "evidence": {
+        "campaign": "SP-Demo-OOS",
+        "sku": "DEMO-OOS",
+        "impression": 3720.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 0.0,
+        "order": 0.0,
+        "ctr": 0.008333333333333333,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.0,
+        "acos": 0.0,
+        "roas": 0.0
+      },
+      "rationale": "CVR低于下限",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "9ffc4d37-f6c3-4f46-b83b-a1e3427abcd0",
+      "idempotency_key": "sha256:4cecdb7eb92708454abbd67045e541166917767942f46e35a585b843e0bfd351",
+      "rule_id": "R04",
+      "priority": "P1",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "term": "cheap roller",
+        "sku": "DEMO-POOR"
+      },
+      "action": "NEGATIVE_EXACT",
+      "before": null,
+      "after": {
+        "negative_keyword": "cheap roller"
+      },
+      "evidence": {
+        "search_term": "cheap roller",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "match_type": "BROAD",
+        "sku": "DEMO-POOR",
+        "impression": 12400.0,
+        "click": 31.0,
+        "spend": 21.69999999999999,
+        "sales": 0.0,
+        "order": 0.0,
+        "target_cpc": 0.5
+      },
+      "rationale": "点击超阈值且无归因订单",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "fc3df63d-36a9-4c5a-a653-3d28e5f746de",
+      "idempotency_key": "sha256:c8dd79f352a579357ce4df2d44f7b3081b0115e2439cd093ed4b8a417e8c1083",
+      "rule_id": "R04",
+      "priority": "P1",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "term": "Acme roller",
+        "sku": "DEMO-POOR"
+      },
+      "action": "NEGATIVE_EXACT",
+      "before": null,
+      "after": {
+        "negative_keyword": "Acme roller"
+      },
+      "evidence": {
+        "search_term": "Acme roller",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "match_type": "BROAD",
+        "sku": "DEMO-POOR",
+        "impression": 10850.0,
+        "click": 31.0,
+        "spend": 21.69999999999999,
+        "sales": 0.0,
+        "order": 0.0,
+        "target_cpc": 0.5
+      },
+      "rationale": "点击超阈值且无归因订单",
+      "guardrails": {
+        "GD-10": "REJECT: protected brand/term"
+      },
+      "mode": "DRY_RUN",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "action_id": "d37de12c-bb06-459d-a42a-dc4651deef08",
+      "idempotency_key": "sha256:1ea901d43495865eac09752497be73eeb9901fd6f5097696571a7c331180cfc8",
+      "rule_id": "R03",
+      "priority": "P1",
+      "entity": {
+        "level": "campaign",
+        "campaign": "SP-Demo-Poor",
+        "sku": "DEMO-POOR"
+      },
+      "action": "BID_ADJUST",
+      "before": null,
+      "after": {
+        "delta": -0.15
+      },
+      "evidence": {
+        "campaign": "SP-Demo-Poor",
+        "sku": "DEMO-POOR",
+        "impression": 21700.0,
+        "click": 62.0,
+        "spend": 37.2,
+        "sales": 40.0,
+        "order": 4.0,
+        "ctr": 0.002857142857142857,
+        "cpc": 0.6000000000000001,
+        "cvr": 0.06451612903225806,
+        "acos": 0.93,
+        "roas": 1.075268817204301
+      },
+      "rationale": "CVR低于下限",
+      "guardrails": {
+        "GD-1": "TRUNCATE",
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    },
+    {
+      "action_id": "0dd5097d-4ea1-4126-8c81-88037215e7e0",
+      "idempotency_key": "sha256:81ced7d96660362c38d1aada3e052c62ac046d7afb430154b391da9fd857f28c",
+      "rule_id": "R11",
+      "priority": "P1",
+      "entity": {
+        "level": "targeting",
+        "targeting": "roller skates broad",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "sku": "DEMO-POOR"
+      },
+      "action": "BID_ADJUST",
+      "before": null,
+      "after": {
+        "delta": -0.15
+      },
+      "evidence": {
+        "targeting": "roller skates broad",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "sku": "DEMO-POOR",
+        "impression": 21700.0,
+        "click": 62.0,
+        "spend": 58.90000000000006,
+        "sales": 40.0,
+        "order": 4.0,
+        "ctr": 0.002857142857142857,
+        "cpc": 0.950000000000001,
+        "cvr": 0.06451612903225806,
+        "acos": 1.4725000000000015,
+        "roas": 0.6791171477079789,
+        "impression_share": 0.0
+      },
+      "rationale": "14/30天效率矩阵",
+      "guardrails": {
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    },
+    {
+      "action_id": "312c1c25-f58b-4120-8d8b-6e1565350401",
+      "idempotency_key": "sha256:754f170470c13f69930f03e6fafeb84cf12a08b90dd3b9787d9425a4db1b6209",
+      "rule_id": "R11",
+      "priority": "P2",
+      "entity": {
+        "level": "targeting",
+        "targeting": "close-match",
+        "campaign": "SP-Demo-Auto",
+        "ad_group_id": "AG-AUTO",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "BID_ADJUST",
+      "before": null,
+      "after": {
+        "delta": 0.1
+      },
+      "evidence": {
+        "targeting": "close-match",
+        "campaign": "SP-Demo-Auto",
+        "ad_group_id": "AG-AUTO",
+        "sku": "DEMO-GOOD",
+        "impression": 18600.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 465.0,
+        "order": 8.0,
+        "ctr": 0.0016666666666666668,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.25806451612903225,
+        "acos": 0.02666666666666668,
+        "roas": 37.499999999999986,
+        "impression_share": 0.0
+      },
+      "rationale": "14/30天效率矩阵",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "8b81a847-a358-4c08-9efd-ec6cc29d163b",
+      "idempotency_key": "sha256:4749087440441b02e4efc5697a005fe3fe1f5991397073538076838cad72e702",
+      "rule_id": "R12",
+      "priority": "P2",
+      "entity": {
+        "level": "placement",
+        "campaign": "SP-Demo-Placement",
+        "placement": "Top of Search"
+      },
+      "action": "PLACEMENT_BID_ADJ",
+      "before": null,
+      "after": {
+        "delta": 0.15
+      },
+      "evidence": {
+        "campaign": "SP-Demo-Placement",
+        "placement": "Top of Search",
+        "impression": 46500.0,
+        "click": 62.0,
+        "spend": 27.899999999999984,
+        "sales": 310.0,
+        "order": 31.0,
+        "ctr": 0.0013333333333333333,
+        "cpc": 0.44999999999999973,
+        "cvr": 0.5,
+        "acos": 0.08999999999999996,
+        "roas": 11.111111111111118
+      },
+      "rationale": "广告位效率调整",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "c82cffdf-d0f6-45b3-80e6-022f569aefb1",
+      "idempotency_key": "sha256:69f47328a1e3627a9eb33fd1d13881cffc2e5d471f1320bbc44e8b2a7b454880",
+      "rule_id": "R11",
+      "priority": "P2",
+      "entity": {
+        "level": "targeting",
+        "targeting": "brand defense",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "sku": "DEMO-POOR"
+      },
+      "action": "BID_ADJUST",
+      "before": null,
+      "after": {
+        "delta": 0.1
+      },
+      "evidence": {
+        "targeting": "brand defense",
+        "campaign": "SP-Demo-Poor",
+        "ad_group_id": "AG-POOR",
+        "sku": "DEMO-POOR",
+        "impression": 10850.0,
+        "click": 31.0,
+        "spend": 21.69999999999999,
+        "sales": 0.0,
+        "order": 0.0,
+        "ctr": 0.002857142857142857,
+        "cpc": 0.6999999999999996,
+        "cvr": 0.0,
+        "acos": 0.0,
+        "roas": 0.0,
+        "impression_share": 0.0
+      },
+      "rationale": "14/30天效率矩阵",
+      "guardrails": {
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    },
+    {
+      "action_id": "17bdc600-4ad7-4662-8baa-36347a9ffcda",
+      "idempotency_key": "sha256:668e9b55831652848ab7bd3d0d3beaefddf394f498962decdb5c33927612d009",
+      "rule_id": "R11",
+      "priority": "P2",
+      "entity": {
+        "level": "targeting",
+        "targeting": "adult roller skate",
+        "campaign": "SP-Demo-Winner",
+        "ad_group_id": "AG-WIN",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "BID_ADJUST",
+      "before": null,
+      "after": {
+        "delta": 0.1
+      },
+      "evidence": {
+        "targeting": "adult roller skate",
+        "campaign": "SP-Demo-Winner",
+        "ad_group_id": "AG-WIN",
+        "sku": "DEMO-GOOD",
+        "impression": 15500.0,
+        "click": 31.0,
+        "spend": 9.3,
+        "sales": 310.0,
+        "order": 11.0,
+        "ctr": 0.002,
+        "cpc": 0.30000000000000004,
+        "cvr": 0.3548387096774194,
+        "acos": 0.030000000000000002,
+        "roas": 33.33333333333333,
+        "impression_share": 0.0
+      },
+      "rationale": "14/30天效率矩阵",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "action_id": "e7609c54-0c54-48e8-905d-47ac0951c583",
+      "idempotency_key": "sha256:c9ae76fdb49efb2fc316d474c18d6800d44af8be6a848ba37b69bbb63f1e9502",
+      "rule_id": "R06",
+      "priority": "P3",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Auto",
+        "term": "beginner roller skates",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "CREATE_EXACT_ADGROUP",
+      "before": null,
+      "after": {
+        "campaign": "[收割]SP-Demo-Auto",
+        "keyword": "beginner roller skates",
+        "match": "EXACT",
+        "bid": 0.4600000000000002
+      },
+      "evidence": {
+        "search_term": "beginner roller skates",
+        "campaign": "SP-Demo-Auto",
+        "sku": "DEMO-GOOD",
+        "match_type": "AUTO",
+        "impression": 18600.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 465.0,
+        "order": 8.0,
+        "ctr": 0.0016666666666666668,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.25806451612903225,
+        "acos": 0.02666666666666668,
+        "roas": 37.499999999999986
+      },
+      "rationale": "AUTO 出单词收割；需人工审批",
+      "guardrails": {},
+      "mode": "DRY_RUN",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "action_id": "ff370c42-01aa-444d-8906-4036b311aca2",
+      "idempotency_key": "sha256:de7b16526e720c1b15fe004670a931243795e9aa0417a1c7f9f775fe9cc9f3ff",
+      "rule_id": "R07",
+      "priority": "P3",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Auto",
+        "term": "beginner roller skates",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "CREATE_PHRASE_ADGROUP",
+      "before": null,
+      "after": {
+        "campaign": "[拓词]SP-Demo-Auto",
+        "keyword": "beginner roller skates",
+        "match": "PHRASE",
+        "bid": 0.3910000000000001
+      },
+      "evidence": {
+        "search_term": "beginner roller skates",
+        "campaign": "SP-Demo-Auto",
+        "sku": "DEMO-GOOD",
+        "match_type": "AUTO",
+        "impression": 18600.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 465.0,
+        "order": 8.0,
+        "ctr": 0.0016666666666666668,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.25806451612903225,
+        "acos": 0.02666666666666668,
+        "roas": 37.499999999999986
+      },
+      "rationale": "收割词拓词；需人工审批",
+      "guardrails": {
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    },
+    {
+      "action_id": "01f046c6-67a7-4066-9a1e-e9c8923ba226",
+      "idempotency_key": "sha256:b8f8c531b6f73123c6fcf684638ab694d688566387dc1200f945a0fa47fcd1d9",
+      "rule_id": "R08",
+      "priority": "P3",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Auto",
+        "term": "beginner roller skates",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "CREATE_LEAKAGE_ADGROUP",
+      "before": null,
+      "after": {
+        "campaign": "[捡漏]beginner roller skates",
+        "keyword": "beginner roller skates",
+        "match": "EXACT",
+        "bid": 0.1,
+        "daily_budget": 5
+      },
+      "evidence": {
+        "search_term": "beginner roller skates",
+        "campaign": "SP-Demo-Auto",
+        "sku": "DEMO-GOOD",
+        "match_type": "AUTO",
+        "impression": 18600.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 465.0,
+        "order": 8.0,
+        "ctr": 0.0016666666666666668,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.25806451612903225,
+        "acos": 0.02666666666666668,
+        "roas": 37.499999999999986
+      },
+      "rationale": "低预算捡漏；需人工审批",
+      "guardrails": {
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    },
+    {
+      "action_id": "37bfa590-9b06-4100-a038-c19730d4cdd8",
+      "idempotency_key": "sha256:b8f8c531b6f73123c6fcf684638ab694d688566387dc1200f945a0fa47fcd1d9",
+      "rule_id": "R08",
+      "priority": "P3",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Auto",
+        "term": "beginner roller skates",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "CREATE_LEAKAGE_ADGROUP",
+      "before": null,
+      "after": {
+        "campaign": "[捡漏]beginner roller skates",
+        "keyword": "beginner roller skates",
+        "match": "PHRASE",
+        "bid": 0.1,
+        "daily_budget": 5
+      },
+      "evidence": {
+        "search_term": "beginner roller skates",
+        "campaign": "SP-Demo-Auto",
+        "sku": "DEMO-GOOD",
+        "match_type": "AUTO",
+        "impression": 18600.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 465.0,
+        "order": 8.0,
+        "ctr": 0.0016666666666666668,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.25806451612903225,
+        "acos": 0.02666666666666668,
+        "roas": 37.499999999999986
+      },
+      "rationale": "低预算捡漏；需人工审批",
+      "guardrails": {
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    },
+    {
+      "action_id": "2f4659c2-eb88-46a9-b97a-4d3db08719dd",
+      "idempotency_key": "sha256:b8f8c531b6f73123c6fcf684638ab694d688566387dc1200f945a0fa47fcd1d9",
+      "rule_id": "R08",
+      "priority": "P3",
+      "entity": {
+        "level": "search_term",
+        "campaign": "SP-Demo-Auto",
+        "term": "beginner roller skates",
+        "sku": "DEMO-GOOD"
+      },
+      "action": "CREATE_LEAKAGE_ADGROUP",
+      "before": null,
+      "after": {
+        "campaign": "[捡漏]beginner roller skates",
+        "keyword": "beginner roller skates",
+        "match": "BROAD",
+        "bid": 0.1,
+        "daily_budget": 5
+      },
+      "evidence": {
+        "search_term": "beginner roller skates",
+        "campaign": "SP-Demo-Auto",
+        "sku": "DEMO-GOOD",
+        "match_type": "AUTO",
+        "impression": 18600.0,
+        "click": 31.0,
+        "spend": 12.400000000000006,
+        "sales": 465.0,
+        "order": 8.0,
+        "ctr": 0.0016666666666666668,
+        "cpc": 0.4000000000000002,
+        "cvr": 0.25806451612903225,
+        "acos": 0.02666666666666668,
+        "roas": 37.499999999999986
+      },
+      "rationale": "低预算捡漏；需人工审批",
+      "guardrails": {
+        "GD-3": "REJECT"
+      },
+      "mode": "DRY_RUN",
+      "status": "REJECTED"
+    }
+  ],
+  "daily_report": "---\nversion: \"1.0.0\"\nlast_modified: \"2026-11-02\"\ncycle: \"per-run\"\nowner: \"ads-automation\"\n---\n\n# SP Ads daily plan - 2026-11-02\n\n- Data window: 2026-09-26 to 2026-10-26 (T-7 attribution cutoff)\n- Mode: DRY_RUN\n- Actions after guardrails: 16\n- By rule: {'R10': 2, 'R03': 2, 'R04': 2, 'R11': 4, 'R12': 1, 'R06': 1, 'R07': 1, 'R08': 3}\n\n## Alerts\n- R01 CTR target drift: actual=0.33%, target=1.50%; approval required to recalibrate\n- R01 CVR target drift: actual=18.82%, target=10.00%; approval required to recalibrate\n- R02 low CTR: listing / price review required; no automated listing change\n",
+  "operation_plan": {
+    "policy": "PRECHECK → P0 → P1 → P2 → APPROVAL; BLOCKED never executes",
+    "stages": [
+      {
+        "order": 0,
+        "kind": "PRECHECK",
+        "title": "数据门禁",
+        "gate": "确认数据窗口截至 T-7、validation.json 无阻断告警且库存快照不超过 3 天。",
+        "actions": []
+      },
+      {
+        "order": 1,
+        "kind": "P0",
+        "title": "库存熔断",
+        "gate": "先处理断货 / 低库存。完成前不得执行任何放量动作。",
+        "actions": [
+          {
+            "action_id": "5da8f513-432e-4b9a-bf20-be30d7578c39",
+            "idempotency_key": "sha256:078a4c4711a0639bae7bd6e2f31debb721ef5fcad40d15051ccddc8a74fa5be0",
+            "rule_id": "R10",
+            "priority": "P0",
+            "entity": {
+              "level": "sku",
+              "sku": "DEMO-OOS"
+            },
+            "action": "PAUSE_ADGROUP",
+            "before": null,
+            "after": {
+              "paused": true
+            },
+            "evidence": {
+              "dos": 0.0,
+              "status": "0"
+            },
+            "rationale": "库存熔断",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          },
+          {
+            "action_id": "699ae826-5181-4ec1-b96a-e86dad60ceff",
+            "idempotency_key": "sha256:3e12f3979659e630238f2be024fa374b2c1113d39bf56eee74590b5b7b717a5a",
+            "rule_id": "R10",
+            "priority": "P0",
+            "entity": {
+              "level": "sku",
+              "sku": "DEMO-LOW"
+            },
+            "action": "BID_ADJUST",
+            "before": null,
+            "after": {
+              "delta": -0.15
+            },
+            "evidence": {
+              "dos": 18.0,
+              "status": "1"
+            },
+            "rationale": "低库存，降低出价",
+            "guardrails": {
+              "GD-1": "TRUNCATE"
+            },
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "kind": "P1",
+        "title": "效率止损",
+        "gate": "核实搜索词、CVR 与出价证据；同一实体每日操作数受护栏限制。",
+        "actions": [
+          {
+            "action_id": "fa9a8135-ebb0-48ad-b98c-80d028fc8135",
+            "idempotency_key": "sha256:76faa24ccf24b6c3f64e69a86699db78b0cd9e4a847d7028349015b97552f9e5",
+            "rule_id": "R03",
+            "priority": "P1",
+            "entity": {
+              "level": "campaign",
+              "campaign": "SP-Demo-OOS",
+              "sku": "DEMO-OOS"
+            },
+            "action": "PAUSE_TARGETING",
+            "before": null,
+            "after": {
+              "paused": true
+            },
+            "evidence": {
+              "campaign": "SP-Demo-OOS",
+              "sku": "DEMO-OOS",
+              "impression": 3720.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 0.0,
+              "order": 0.0,
+              "ctr": 0.008333333333333333,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.0,
+              "acos": 0.0,
+              "roas": 0.0
+            },
+            "rationale": "CVR低于下限",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          },
+          {
+            "action_id": "9ffc4d37-f6c3-4f46-b83b-a1e3427abcd0",
+            "idempotency_key": "sha256:4cecdb7eb92708454abbd67045e541166917767942f46e35a585b843e0bfd351",
+            "rule_id": "R04",
+            "priority": "P1",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "term": "cheap roller",
+              "sku": "DEMO-POOR"
+            },
+            "action": "NEGATIVE_EXACT",
+            "before": null,
+            "after": {
+              "negative_keyword": "cheap roller"
+            },
+            "evidence": {
+              "search_term": "cheap roller",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "match_type": "BROAD",
+              "sku": "DEMO-POOR",
+              "impression": 12400.0,
+              "click": 31.0,
+              "spend": 21.69999999999999,
+              "sales": 0.0,
+              "order": 0.0,
+              "target_cpc": 0.5
+            },
+            "rationale": "点击超阈值且无归因订单",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "kind": "P2",
+        "title": "放量与结构优化",
+        "gate": "仅在 P0/P1 无冲突后处理预算、广告位和健康检查。",
+        "actions": [
+          {
+            "action_id": "17bdc600-4ad7-4662-8baa-36347a9ffcda",
+            "idempotency_key": "sha256:668e9b55831652848ab7bd3d0d3beaefddf394f498962decdb5c33927612d009",
+            "rule_id": "R11",
+            "priority": "P2",
+            "entity": {
+              "level": "targeting",
+              "targeting": "adult roller skate",
+              "campaign": "SP-Demo-Winner",
+              "ad_group_id": "AG-WIN",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "BID_ADJUST",
+            "before": null,
+            "after": {
+              "delta": 0.1
+            },
+            "evidence": {
+              "targeting": "adult roller skate",
+              "campaign": "SP-Demo-Winner",
+              "ad_group_id": "AG-WIN",
+              "sku": "DEMO-GOOD",
+              "impression": 15500.0,
+              "click": 31.0,
+              "spend": 9.3,
+              "sales": 310.0,
+              "order": 11.0,
+              "ctr": 0.002,
+              "cpc": 0.30000000000000004,
+              "cvr": 0.3548387096774194,
+              "acos": 0.030000000000000002,
+              "roas": 33.33333333333333,
+              "impression_share": 0.0
+            },
+            "rationale": "14/30天效率矩阵",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          },
+          {
+            "action_id": "312c1c25-f58b-4120-8d8b-6e1565350401",
+            "idempotency_key": "sha256:754f170470c13f69930f03e6fafeb84cf12a08b90dd3b9787d9425a4db1b6209",
+            "rule_id": "R11",
+            "priority": "P2",
+            "entity": {
+              "level": "targeting",
+              "targeting": "close-match",
+              "campaign": "SP-Demo-Auto",
+              "ad_group_id": "AG-AUTO",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "BID_ADJUST",
+            "before": null,
+            "after": {
+              "delta": 0.1
+            },
+            "evidence": {
+              "targeting": "close-match",
+              "campaign": "SP-Demo-Auto",
+              "ad_group_id": "AG-AUTO",
+              "sku": "DEMO-GOOD",
+              "impression": 18600.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 465.0,
+              "order": 8.0,
+              "ctr": 0.0016666666666666668,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.25806451612903225,
+              "acos": 0.02666666666666668,
+              "roas": 37.499999999999986,
+              "impression_share": 0.0
+            },
+            "rationale": "14/30天效率矩阵",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          },
+          {
+            "action_id": "8b81a847-a358-4c08-9efd-ec6cc29d163b",
+            "idempotency_key": "sha256:4749087440441b02e4efc5697a005fe3fe1f5991397073538076838cad72e702",
+            "rule_id": "R12",
+            "priority": "P2",
+            "entity": {
+              "level": "placement",
+              "campaign": "SP-Demo-Placement",
+              "placement": "Top of Search"
+            },
+            "action": "PLACEMENT_BID_ADJ",
+            "before": null,
+            "after": {
+              "delta": 0.15
+            },
+            "evidence": {
+              "campaign": "SP-Demo-Placement",
+              "placement": "Top of Search",
+              "impression": 46500.0,
+              "click": 62.0,
+              "spend": 27.899999999999984,
+              "sales": 310.0,
+              "order": 31.0,
+              "ctr": 0.0013333333333333333,
+              "cpc": 0.44999999999999973,
+              "cvr": 0.5,
+              "acos": 0.08999999999999996,
+              "roas": 11.111111111111118
+            },
+            "rationale": "广告位效率调整",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_REVIEW"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "kind": "APPROVAL",
+        "title": "人工审批队列",
+        "gate": "新建组、拓词、捡漏、品牌词或其他待审批项必须获运营批准后，才可交给外部执行器。",
+        "actions": [
+          {
+            "action_id": "fc3df63d-36a9-4c5a-a653-3d28e5f746de",
+            "idempotency_key": "sha256:c8dd79f352a579357ce4df2d44f7b3081b0115e2439cd093ed4b8a417e8c1083",
+            "rule_id": "R04",
+            "priority": "P1",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "term": "Acme roller",
+              "sku": "DEMO-POOR"
+            },
+            "action": "NEGATIVE_EXACT",
+            "before": null,
+            "after": {
+              "negative_keyword": "Acme roller"
+            },
+            "evidence": {
+              "search_term": "Acme roller",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "match_type": "BROAD",
+              "sku": "DEMO-POOR",
+              "impression": 10850.0,
+              "click": 31.0,
+              "spend": 21.69999999999999,
+              "sales": 0.0,
+              "order": 0.0,
+              "target_cpc": 0.5
+            },
+            "rationale": "点击超阈值且无归因订单",
+            "guardrails": {
+              "GD-10": "REJECT: protected brand/term"
+            },
+            "mode": "DRY_RUN",
+            "status": "PENDING_APPROVAL"
+          },
+          {
+            "action_id": "e7609c54-0c54-48e8-905d-47ac0951c583",
+            "idempotency_key": "sha256:c9ae76fdb49efb2fc316d474c18d6800d44af8be6a848ba37b69bbb63f1e9502",
+            "rule_id": "R06",
+            "priority": "P3",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Auto",
+              "term": "beginner roller skates",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "CREATE_EXACT_ADGROUP",
+            "before": null,
+            "after": {
+              "campaign": "[收割]SP-Demo-Auto",
+              "keyword": "beginner roller skates",
+              "match": "EXACT",
+              "bid": 0.4600000000000002
+            },
+            "evidence": {
+              "search_term": "beginner roller skates",
+              "campaign": "SP-Demo-Auto",
+              "sku": "DEMO-GOOD",
+              "match_type": "AUTO",
+              "impression": 18600.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 465.0,
+              "order": 8.0,
+              "ctr": 0.0016666666666666668,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.25806451612903225,
+              "acos": 0.02666666666666668,
+              "roas": 37.499999999999986
+            },
+            "rationale": "AUTO 出单词收割；需人工审批",
+            "guardrails": {},
+            "mode": "DRY_RUN",
+            "status": "PENDING_APPROVAL"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "kind": "BLOCKED",
+        "title": "阻止执行",
+        "gate": "被护栏拒绝的项仅保留审计记录；先修复触发护栏的原因。",
+        "actions": [
+          {
+            "action_id": "d37de12c-bb06-459d-a42a-dc4651deef08",
+            "idempotency_key": "sha256:1ea901d43495865eac09752497be73eeb9901fd6f5097696571a7c331180cfc8",
+            "rule_id": "R03",
+            "priority": "P1",
+            "entity": {
+              "level": "campaign",
+              "campaign": "SP-Demo-Poor",
+              "sku": "DEMO-POOR"
+            },
+            "action": "BID_ADJUST",
+            "before": null,
+            "after": {
+              "delta": -0.15
+            },
+            "evidence": {
+              "campaign": "SP-Demo-Poor",
+              "sku": "DEMO-POOR",
+              "impression": 21700.0,
+              "click": 62.0,
+              "spend": 37.2,
+              "sales": 40.0,
+              "order": 4.0,
+              "ctr": 0.002857142857142857,
+              "cpc": 0.6000000000000001,
+              "cvr": 0.06451612903225806,
+              "acos": 0.93,
+              "roas": 1.075268817204301
+            },
+            "rationale": "CVR低于下限",
+            "guardrails": {
+              "GD-1": "TRUNCATE",
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          },
+          {
+            "action_id": "0dd5097d-4ea1-4126-8c81-88037215e7e0",
+            "idempotency_key": "sha256:81ced7d96660362c38d1aada3e052c62ac046d7afb430154b391da9fd857f28c",
+            "rule_id": "R11",
+            "priority": "P1",
+            "entity": {
+              "level": "targeting",
+              "targeting": "roller skates broad",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "sku": "DEMO-POOR"
+            },
+            "action": "BID_ADJUST",
+            "before": null,
+            "after": {
+              "delta": -0.15
+            },
+            "evidence": {
+              "targeting": "roller skates broad",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "sku": "DEMO-POOR",
+              "impression": 21700.0,
+              "click": 62.0,
+              "spend": 58.90000000000006,
+              "sales": 40.0,
+              "order": 4.0,
+              "ctr": 0.002857142857142857,
+              "cpc": 0.950000000000001,
+              "cvr": 0.06451612903225806,
+              "acos": 1.4725000000000015,
+              "roas": 0.6791171477079789,
+              "impression_share": 0.0
+            },
+            "rationale": "14/30天效率矩阵",
+            "guardrails": {
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          },
+          {
+            "action_id": "c82cffdf-d0f6-45b3-80e6-022f569aefb1",
+            "idempotency_key": "sha256:69f47328a1e3627a9eb33fd1d13881cffc2e5d471f1320bbc44e8b2a7b454880",
+            "rule_id": "R11",
+            "priority": "P2",
+            "entity": {
+              "level": "targeting",
+              "targeting": "brand defense",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "sku": "DEMO-POOR"
+            },
+            "action": "BID_ADJUST",
+            "before": null,
+            "after": {
+              "delta": 0.1
+            },
+            "evidence": {
+              "targeting": "brand defense",
+              "campaign": "SP-Demo-Poor",
+              "ad_group_id": "AG-POOR",
+              "sku": "DEMO-POOR",
+              "impression": 10850.0,
+              "click": 31.0,
+              "spend": 21.69999999999999,
+              "sales": 0.0,
+              "order": 0.0,
+              "ctr": 0.002857142857142857,
+              "cpc": 0.6999999999999996,
+              "cvr": 0.0,
+              "acos": 0.0,
+              "roas": 0.0,
+              "impression_share": 0.0
+            },
+            "rationale": "14/30天效率矩阵",
+            "guardrails": {
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          },
+          {
+            "action_id": "ff370c42-01aa-444d-8906-4036b311aca2",
+            "idempotency_key": "sha256:de7b16526e720c1b15fe004670a931243795e9aa0417a1c7f9f775fe9cc9f3ff",
+            "rule_id": "R07",
+            "priority": "P3",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Auto",
+              "term": "beginner roller skates",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "CREATE_PHRASE_ADGROUP",
+            "before": null,
+            "after": {
+              "campaign": "[拓词]SP-Demo-Auto",
+              "keyword": "beginner roller skates",
+              "match": "PHRASE",
+              "bid": 0.3910000000000001
+            },
+            "evidence": {
+              "search_term": "beginner roller skates",
+              "campaign": "SP-Demo-Auto",
+              "sku": "DEMO-GOOD",
+              "match_type": "AUTO",
+              "impression": 18600.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 465.0,
+              "order": 8.0,
+              "ctr": 0.0016666666666666668,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.25806451612903225,
+              "acos": 0.02666666666666668,
+              "roas": 37.499999999999986
+            },
+            "rationale": "收割词拓词；需人工审批",
+            "guardrails": {
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          },
+          {
+            "action_id": "01f046c6-67a7-4066-9a1e-e9c8923ba226",
+            "idempotency_key": "sha256:b8f8c531b6f73123c6fcf684638ab694d688566387dc1200f945a0fa47fcd1d9",
+            "rule_id": "R08",
+            "priority": "P3",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Auto",
+              "term": "beginner roller skates",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "CREATE_LEAKAGE_ADGROUP",
+            "before": null,
+            "after": {
+              "campaign": "[捡漏]beginner roller skates",
+              "keyword": "beginner roller skates",
+              "match": "EXACT",
+              "bid": 0.1,
+              "daily_budget": 5
+            },
+            "evidence": {
+              "search_term": "beginner roller skates",
+              "campaign": "SP-Demo-Auto",
+              "sku": "DEMO-GOOD",
+              "match_type": "AUTO",
+              "impression": 18600.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 465.0,
+              "order": 8.0,
+              "ctr": 0.0016666666666666668,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.25806451612903225,
+              "acos": 0.02666666666666668,
+              "roas": 37.499999999999986
+            },
+            "rationale": "低预算捡漏；需人工审批",
+            "guardrails": {
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          },
+          {
+            "action_id": "37bfa590-9b06-4100-a038-c19730d4cdd8",
+            "idempotency_key": "sha256:b8f8c531b6f73123c6fcf684638ab694d688566387dc1200f945a0fa47fcd1d9",
+            "rule_id": "R08",
+            "priority": "P3",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Auto",
+              "term": "beginner roller skates",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "CREATE_LEAKAGE_ADGROUP",
+            "before": null,
+            "after": {
+              "campaign": "[捡漏]beginner roller skates",
+              "keyword": "beginner roller skates",
+              "match": "PHRASE",
+              "bid": 0.1,
+              "daily_budget": 5
+            },
+            "evidence": {
+              "search_term": "beginner roller skates",
+              "campaign": "SP-Demo-Auto",
+              "sku": "DEMO-GOOD",
+              "match_type": "AUTO",
+              "impression": 18600.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 465.0,
+              "order": 8.0,
+              "ctr": 0.0016666666666666668,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.25806451612903225,
+              "acos": 0.02666666666666668,
+              "roas": 37.499999999999986
+            },
+            "rationale": "低预算捡漏；需人工审批",
+            "guardrails": {
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          },
+          {
+            "action_id": "2f4659c2-eb88-46a9-b97a-4d3db08719dd",
+            "idempotency_key": "sha256:b8f8c531b6f73123c6fcf684638ab694d688566387dc1200f945a0fa47fcd1d9",
+            "rule_id": "R08",
+            "priority": "P3",
+            "entity": {
+              "level": "search_term",
+              "campaign": "SP-Demo-Auto",
+              "term": "beginner roller skates",
+              "sku": "DEMO-GOOD"
+            },
+            "action": "CREATE_LEAKAGE_ADGROUP",
+            "before": null,
+            "after": {
+              "campaign": "[捡漏]beginner roller skates",
+              "keyword": "beginner roller skates",
+              "match": "BROAD",
+              "bid": 0.1,
+              "daily_budget": 5
+            },
+            "evidence": {
+              "search_term": "beginner roller skates",
+              "campaign": "SP-Demo-Auto",
+              "sku": "DEMO-GOOD",
+              "match_type": "AUTO",
+              "impression": 18600.0,
+              "click": 31.0,
+              "spend": 12.400000000000006,
+              "sales": 465.0,
+              "order": 8.0,
+              "ctr": 0.0016666666666666668,
+              "cpc": 0.4000000000000002,
+              "cvr": 0.25806451612903225,
+              "acos": 0.02666666666666668,
+              "roas": 37.499999999999986
+            },
+            "rationale": "低预算捡漏；需人工审批",
+            "guardrails": {
+              "GD-3": "REJECT"
+            },
+            "mode": "DRY_RUN",
+            "status": "REJECTED"
+          }
+        ]
+      }
+    ]
+  }
+}

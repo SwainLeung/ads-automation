@@ -1,0 +1,22 @@
+{
+  "schema_version": "governed-project-state@1.0.0",
+  "project_id": "ads-automation",
+  "stage": "executing",
+  "status": "pass",
+  "owner": "ads-automation",
+  "generated_at": "2026-11-04T09:00:28Z",
+  "last_verified_at": "2026-11-04T09:00:28Z",
+  "freshness_ttl_hours": 24,
+  "run_id": null,
+  "execution_scope": "project_root_execution",
+  "startup_context_ref": "D:\\AI Agent Governance\\reports\\local\\startup-context\\startup-ads-automation-20261104T090028Z.json",
+  "source_refs": ["AGENTS.md", "governance/ssot-manifest.json", "WORKFLOW.md"],
+  "evidence": ["scripts/governance_check.py", "scripts/verify.ps1", "demo/operation_dashboard_demo.html"],
+  "next_action": "Use a fresh governance startup context before each project start or context switch, then maintain the v1.1.0 documentation release process.",
+  "dependencies": ["D:\\AI Agent Governance", "D:\\AI Agent Manager"],
+  "failure": null,
+  "reconciliation": {"status": "not_run", "checked_at": "2026-11-04T08:58:00Z", "evidence_ref": "scripts/governance_check.py"},
+  "metrics": {"project_version": "1.1.0", "unit_tests": 8, "governance_check": "pass", "documentation_system": "pass"},
+  "decision": null,
+  "rollback_ref": null
+}

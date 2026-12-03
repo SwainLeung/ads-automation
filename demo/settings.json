@@ -1,0 +1,15 @@
+{
+  "mode": "DRY_RUN",
+  "target_order": 78,
+  "target_cvr": 0.1,
+  "target_ctr": 0.015,
+  "target_acos": 0.25,
+  "gross_margin": 0.35,
+  "brand_terms": [
+    "Acme"
+  ],
+  "protected_terms": [],
+  "default_price": 20,
+  "max_new_per_week": 3,
+  "max_daily_actions": 500
+}

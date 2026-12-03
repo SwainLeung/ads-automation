@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "project_id": "ads-automation",
+  "governance_mode": "project-bridge",
+  "canonical_sources": {
+    "agent_governance_contract": "D:\\AI Agent Governance\\AGENTS.md",
+    "project_state_schema": "D:\\AI Agent Governance\\config\\project-governance.schema.json",
+    "agent_manager_contract": "D:\\AI Agent Manager\\AGENTS.md",
+    "agent_manager_adapter": "D:\\AI Agent Manager\\ADAPTER.md",
+    "ai_sites_ssot_convention": "D:\\AI sites\\AGENTS.md"
+  },
+  "project_authority": {
+    "decision_engine": "src/ads_automation/main.py",
+    "dashboard_exporter": "scripts/export_dashboard.py",
+    "operation_dashboard_template": "web/agent_decision_center.html",
+    "runtime_configuration": "config/settings.json",
+    "workflow_contract": "WORKFLOW.md",
+    "agent_contract": "AGENTS.md"
+  },
+  "runtime_boundaries": {
+    "private_ignored": [".agent-manager/", ".governance/", "input/", "output/"],
+    "fictional_demo": ["demo/"],
+    "external_execution": "blocked_pending_reviewed_executor"
+  },
+  "central_registration": {
+    "status": "registered",
+    "project_id": "ads-automation",
+    "execution_scope": "project_root_execution",
+    "startup_context_ref": "D:\\AI Agent Governance\\reports\\local\\startup-context\\startup-ads-automation-20261104T090028Z.json",
+    "policy": "Registry changes remain approval-gated; use governance preflight before every project start or context switch."
+  }
+}

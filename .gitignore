@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+config/settings.json
+input/*.csv
+output/
+.agent-manager/
+.governance/

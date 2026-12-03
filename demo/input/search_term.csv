@@ -1,0 +1,156 @@
+date,campaign,ad_group_id,sku,search_term,targeting,match_type,impression,click,spend,sales,order
+2026-09-26,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-09-26,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-09-26,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,10,1
+2026-09-26,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-09-26,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-09-27,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-09-27,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-09-27,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-09-27,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-09-27,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-09-28,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-09-28,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-09-28,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-09-28,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-09-28,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-09-29,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-09-29,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-09-29,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-09-29,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-09-29,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-09-30,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-09-30,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-09-30,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-09-30,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-09-30,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-01,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-01,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-01,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-01,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-01,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-02,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-02,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-02,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-02,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-02,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-03,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-03,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-03,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-03,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-03,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-04,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-04,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-04,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-04,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-04,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-05,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-05,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-05,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-05,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-05,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-06,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-06,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-06,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,10,1
+2026-10-06,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-06,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-07,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-07,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-07,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-07,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-07,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-08,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-08,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-08,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-08,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-08,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-09,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-09,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-09,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-09,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-09,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-10,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-10,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-10,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-10,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-10,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-11,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-11,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-11,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-11,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-11,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-12,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-12,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-12,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-12,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-12,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-13,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-13,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-13,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-13,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-13,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-14,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-14,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-14,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-14,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-14,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-15,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-15,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-15,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-15,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-15,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-16,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-16,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-16,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,10,1
+2026-10-16,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-16,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-17,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-17,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-17,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-17,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-17,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-18,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-18,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-18,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-18,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-18,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-19,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-19,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-19,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-19,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-19,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-20,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-20,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-20,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-20,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-20,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-21,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-21,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-21,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-21,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-21,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-22,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-22,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-22,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-22,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-22,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-23,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-23,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-23,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-23,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-23,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-24,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-24,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-24,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-24,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-24,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,1
+2026-10-25,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-25,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-25,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,0,0
+2026-10-25,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,0
+2026-10-25,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0
+2026-10-26,SP-Demo-Poor,AG-POOR,DEMO-POOR,cheap roller,roller skates broad,BROAD,400,1,0.7,0,0
+2026-10-26,SP-Demo-Poor,AG-POOR,DEMO-POOR,Acme roller,brand defense,BROAD,350,1,0.7,0,0
+2026-10-26,SP-Demo-Poor,AG-POOR,DEMO-POOR,poor intent,roller skates broad,BROAD,300,1,1.2,10,1
+2026-10-26,SP-Demo-Winner,AG-WIN,DEMO-GOOD,adult roller skate,adult roller skate,EXACT,500,1,0.3,10,1
+2026-10-26,SP-Demo-Auto,AG-AUTO,DEMO-GOOD,beginner roller skates,close-match,AUTO,600,1,0.4,15,0

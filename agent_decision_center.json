@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-11-04T08:10:06.590476+00:00",
+  "run": "未加载运行数据",
+  "validation": {
+    "alerts": [
+      "尚未导入广告报表；请先执行 scripts/run_daily.ps1。"
+    ]
+  },
+  "summary": {
+    "total": 0,
+    "by_rule": {},
+    "by_status": {},
+    "by_priority": {}
+  },
+  "actions": [],
+  "daily_report": "",
+  "operation_plan": {
+    "policy": "PRECHECK → P0 → P1 → P2 → APPROVAL; BLOCKED never executes",
+    "stages": [
+      {
+        "order": 0,
+        "kind": "PRECHECK",
+        "title": "数据门禁",
+        "gate": "确认数据窗口截至 T-7、validation.json 无阻断告警且库存快照不超过 3 天。",
+        "actions": []
+      },
+      {
+        "order": 1,
+        "kind": "P0",
+        "title": "库存熔断",
+        "gate": "先处理断货 / 低库存。完成前不得执行任何放量动作。",
+        "actions": []
+      },
+      {
+        "order": 2,
+        "kind": "P1",
+        "title": "效率止损",
+        "gate": "核实搜索词、CVR 与出价证据；同一实体每日操作数受护栏限制。",
+        "actions": []
+      },
+      {
+        "order": 3,
+        "kind": "P2",
+        "title": "放量与结构优化",
+        "gate": "仅在 P0/P1 无冲突后处理预算、广告位和健康检查。",
+        "actions": []
+      },
+      {
+        "order": 4,
+        "kind": "APPROVAL",
+        "title": "人工审批队列",
+        "gate": "新建组、拓词、捡漏、品牌词或其他待审批项必须获运营批准后，才可交给外部执行器。",
+        "actions": []
+      },
+      {
+        "order": 5,
+        "kind": "BLOCKED",
+        "title": "阻止执行",
+        "gate": "被护栏拒绝的项仅保留审计记录；先修复触发护栏的原因。",
+        "actions": []
+      }
+    ]
+  }
+}

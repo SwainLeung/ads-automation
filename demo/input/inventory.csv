@@ -1,0 +1,5 @@
+sku,status,available,days_of_supply,units_shipped_t30,price,snapshot_date
+DEMO-OOS,0,0,0,12,20,2026-11-01
+DEMO-LOW,1,18,18,30,20,2026-11-01
+DEMO-POOR,2,300,60,150,20,2026-11-01
+DEMO-GOOD,2,500,90,150,20,2026-11-01
