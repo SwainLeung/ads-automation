@@ -1,0 +1,16 @@
+{
+  "today": "2026-11-02",
+  "as_of_date": "2026-10-26",
+  "window": "2026-09-26..2026-10-26",
+  "report_rows": {
+    "advertised_product": 93,
+    "search_term": 155,
+    "placement": 31,
+    "inventory": 4
+  },
+  "alerts": [
+    "R01 CTR target drift: actual=0.33%, target=1.50%; approval required to recalibrate",
+    "R01 CVR target drift: actual=18.82%, target=10.00%; approval required to recalibrate",
+    "R02 low CTR: listing / price review required; no automated listing change"
+  ]
+}

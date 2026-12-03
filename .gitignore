@@ -5,3 +5,9 @@ input/*.csv
 output/
 .agent-manager/
 .governance/
+
+# Real operational data (never commit); demo snapshots are force-added once.
+input/real/
+output/real/
+config/settings.real.json
+demo/private/

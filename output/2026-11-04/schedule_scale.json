@@ -1,0 +1,48 @@
+[
+  {
+    "action_id": "d751da81-497d-4aa9-a7f7-9baa54d9cb26",
+    "idempotency_key": "sha256:a214ddff7c2e0142a9258a471ccfd751e8da4006420fb8497e4eb0e9dc6e477e",
+    "rule_id": "R09",
+    "priority": "P2",
+    "entity": {
+      "level": "campaign",
+      "campaign": "Campaign A"
+    },
+    "action": "SCALE_BIDS",
+    "before": null,
+    "after": {
+      "ratio": 0.3,
+      "timezone": "America/New_York"
+    },
+    "evidence": {
+      "scheduled_event": "scale"
+    },
+    "rationale": "分时投放出价切换（仅计划）",
+    "guardrails": {},
+    "mode": "DRY_RUN",
+    "status": "PENDING_REVIEW"
+  },
+  {
+    "action_id": "34014bd8-43bf-4b40-8acc-8e330541393f",
+    "idempotency_key": "sha256:568240f383dd3f17f3dbe8e990aac0343430ecc7e9dc363d4e45ace78cfd9225",
+    "rule_id": "R09",
+    "priority": "P2",
+    "entity": {
+      "level": "campaign",
+      "campaign": "Campaign B"
+    },
+    "action": "SCALE_BIDS",
+    "before": null,
+    "after": {
+      "ratio": 0.3,
+      "timezone": "America/New_York"
+    },
+    "evidence": {
+      "scheduled_event": "scale"
+    },
+    "rationale": "分时投放出价切换（仅计划）",
+    "guardrails": {},
+    "mode": "DRY_RUN",
+    "status": "PENDING_REVIEW"
+  }
+]
