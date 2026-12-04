@@ -1,0 +1,31 @@
+{
+  "schema_version": "vibe-delivery-truth-oracle@1.0.0",
+  "change_id": "PILOT-ADS-002",
+  "agent_writable": false,
+  "owner": "ads-automation",
+  "files": [
+    {
+      "id": "ORC-01",
+      "path": "oracle/business-rules.json",
+      "sha256": "82fd15d355135150ee93da62ad79c4989af5a08a6c782172d27dcd46f402ad2a"
+    },
+    {
+      "id": "ORC-02",
+      "path": "oracle/api-contract.json",
+      "sha256": "eeb0048d751773296c313accfa6afd7effe2aa6d9cd379515a0453629f40cccf"
+    },
+    {
+      "id": "ORC-03",
+      "path": "oracle/golden-samples.jsonl",
+      "sha256": "aef4c54ff97eaeff0288d82535680c8eae6fc4bf7563a2a455e0a6561bcd3219"
+    },
+    {
+      "id": "ORC-04",
+      "path": "oracle/protected-rules.md",
+      "sha256": "449cb9fccde75c4dfe594f65e2ea7ee4def3b2ab21b48d076b6aab32eecc2e8b"
+    }
+  ],
+  "forbidden_writes": [
+    "oracle/"
+  ]
+}

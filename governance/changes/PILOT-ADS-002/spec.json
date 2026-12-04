@@ -1,0 +1,57 @@
+{
+  "schema_version": "vibe-delivery-spec@1.0.0",
+  "spec_version": "1.0.0",
+  "level": "L3",
+  "change_id": "PILOT-ADS-002",
+  "intent": "预算/账户/动作数配置为 0 或负数时必须 fail-closed，不能生成预算为 0 的动作。",
+  "scope": [
+    "engine.validate_config 与 plan 入口"
+  ],
+  "non_goals": [
+    "不改变 R05 的 10% 增幅",
+    "不改变账户预算语义",
+    "不新增配置项"
+  ],
+  "acceptance": [
+    "budget_cap=0 -> ValueError",
+    "max_daily_actions=0 -> ValueError",
+    "合法配置仍正常规划"
+  ],
+  "nfr": [
+    "纯校验，无 IO",
+    "错误信息包含字段名"
+  ],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "story": "作为投放负责人，预算上限为 0 时必须拒绝启动",
+      "acceptance": [
+        "budget_cap<=0 -> ValueError"
+      ],
+      "edge_cases": [
+        "负数同样拒绝",
+        "合法正值通过"
+      ]
+    },
+    {
+      "id": "REQ-002",
+      "story": "作为维护者，每日动作数为 0 时必须拒绝",
+      "acceptance": [
+        "max_daily_actions<=0 -> ValueError"
+      ],
+      "edge_cases": [
+        "负数拒绝"
+      ]
+    },
+    {
+      "id": "REQ-003",
+      "story": "作为维护者，默认价格不得为负",
+      "acceptance": [
+        "default_price<0 -> ValueError"
+      ],
+      "edge_cases": [
+        "0 允许"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "vibe-delivery-contract@1.0.0",
+  "function": "validate_config",
+  "input": "cfg: dict",
+  "output": "None",
+  "errors": [
+    "ValueError"
+  ]
+}

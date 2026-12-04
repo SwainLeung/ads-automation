@@ -66,7 +66,13 @@ def action(rule, priority, entity, kind, before, after, evidence, rationale, tod
     seed="|".join([rule,json.dumps(entity,sort_keys=True,default=str),kind,today.isoformat()])
     return {"action_id":str(uuid.uuid4()),"idempotency_key":"sha256:"+hashlib.sha256(seed.encode()).hexdigest(),"rule_id":rule,"priority":priority,"entity":entity,"action":kind,"before":before,"after":after,"evidence":evidence,"rationale":rationale,"guardrails":{},"mode":"DRY_RUN","status":"PENDING_APPROVAL" if approval else "PENDING_REVIEW"}
 
+def validate_config(cfg):
+    for key in ("budget_cap","account_daily_budget","max_daily_actions"):
+        if num(cfg.get(key)) <= 0: raise ValueError(f"{key} must be > 0")
+    if num(cfg.get("default_price")) < 0: raise ValueError("default_price must be >= 0")
+
 def plan(cfg, reports, today):
+    validate_config(cfg)
     cutoff=today-timedelta(days=int(cfg["attribution_lag_days"])); start=cutoff-timedelta(days=30)
     alerts=[]; actions=[]
     def usable(rows): return [r for r in rows if r.get("date") and start <= day(r["date"]) <= cutoff]

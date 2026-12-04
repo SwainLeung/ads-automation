@@ -1,0 +1,28 @@
+{
+  "schema_version": "vibe-delivery-decision@1.0.0",
+  "project_id": "ads-automation",
+  "decision_id": "DECISION-2026-12-04-ADS-002",
+  "change_id": "PILOT-ADS-002",
+  "title": "Reject non-positive money config",
+  "status": "accepted",
+  "reviewer": "ads-automation",
+  "decided_at": "2026-12-04T06:50:00Z",
+  "scope": [
+    "src/ads_automation/main.py",
+    "oracle/"
+  ],
+  "artifact_sha256": {
+    "manifest": "b0dd100035ac29dd96ccfda5ad958dad1896dab9d86d5b5943b812b7f2d2d5f1",
+    "truth_registry": "ee170697212d4f5943c32b54777b3f87d2e887ebda80788061c54f1ebf81790a"
+  },
+  "rationale": [
+    "0/负预算会生成预算为 0 的动作",
+    "fail-closed 优于静默降级",
+    "变异 3/3 被杀"
+  ],
+  "evidence": [
+    "evidence/tdd.json",
+    "evidence/mutation.json",
+    "oracle/golden-samples.jsonl"
+  ]
+}

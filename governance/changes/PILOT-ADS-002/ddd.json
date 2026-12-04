@@ -1,0 +1,24 @@
+{
+  "schema_version": "vibe-delivery-ddd@1.0.0",
+  "bounded_context": "ads.engine.config",
+  "contexts": [
+    {
+      "name": "ads.engine.config",
+      "responsibility": "资金与动作上限配置校验"
+    },
+    {
+      "name": "ads.engine.planning",
+      "responsibility": "生成 DRY_RUN 动作"
+    }
+  ],
+  "language": {
+    "预算上限": "单活动预算的硬上限",
+    "账户日预算": "账户级日预算",
+    "每日动作数": "guard 保留的动作上限"
+  },
+  "invariants": [
+    "资金类配置必须 > 0",
+    "校验失败不得产生动作",
+    "DRY_RUN 始终默认"
+  ]
+}

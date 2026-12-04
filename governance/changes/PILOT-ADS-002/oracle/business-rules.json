@@ -1,0 +1,20 @@
+{
+  "schema_version": "vibe-delivery-oracle@1.0.0",
+  "rules": [
+    {
+      "id": "BR-001",
+      "condition": "budget_cap <= 0",
+      "conclusion": "拒绝规划"
+    },
+    {
+      "id": "BR-002",
+      "condition": "max_daily_actions <= 0",
+      "conclusion": "拒绝规划"
+    },
+    {
+      "id": "BR-003",
+      "condition": "default_price < 0",
+      "conclusion": "拒绝规划"
+    }
+  ]
+}
