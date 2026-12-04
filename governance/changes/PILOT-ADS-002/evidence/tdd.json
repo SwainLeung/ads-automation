@@ -1,0 +1,40 @@
+{
+  "schema_version": "vibe-delivery-tdd-evidence@1.0.0",
+  "change_id": "PILOT-ADS-002",
+  "mode": "tdd-real",
+  "entries": [
+    {
+      "task": "TASK-01",
+      "test": "test_plan_rejects_non_positive_budget_cap",
+      "red": {
+        "at": "2026-12-04T06:49:09.798546Z",
+        "exit_code": 1,
+        "test_sha256": "220e100914dd9ab12dfd6456e28cbd490547960f18033b7307f5e3aa34ef3733",
+        "output_sha256": "bb270fdea2f11531cab92ecd342c1a19eac92111fdeee3a0e81983ca27d74708"
+      },
+      "green": {
+        "at": "2026-12-04T06:49:17.685386Z",
+        "exit_code": 0,
+        "test_sha256": "220e100914dd9ab12dfd6456e28cbd490547960f18033b7307f5e3aa34ef3733",
+        "output_sha256": "f0ba0147a255cbd9cb67c74710cff3c355e762e15b97d94dce9c534545cb3a08"
+      }
+    },
+    {
+      "task": "TASK-02",
+      "test": "test_plan_rejects_non_positive_max_daily_actions",
+      "red": {
+        "at": "2026-12-04T06:49:09.798546Z",
+        "exit_code": 1,
+        "test_sha256": "220e100914dd9ab12dfd6456e28cbd490547960f18033b7307f5e3aa34ef3733",
+        "output_sha256": "bb270fdea2f11531cab92ecd342c1a19eac92111fdeee3a0e81983ca27d74708"
+      },
+      "green": {
+        "at": "2026-12-04T06:49:17.685386Z",
+        "exit_code": 0,
+        "test_sha256": "220e100914dd9ab12dfd6456e28cbd490547960f18033b7307f5e3aa34ef3733",
+        "output_sha256": "f0ba0147a255cbd9cb67c74710cff3c355e762e15b97d94dce9c534545cb3a08"
+      }
+    }
+  ],
+  "known_gaps": []
+}

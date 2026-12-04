@@ -1,0 +1,32 @@
+{
+  "total": 3,
+  "killed": 3,
+  "survived": 0,
+  "score": 1.0,
+  "results": [
+    {
+      "id": "MUT-01",
+      "description": "允许 budget_cap=0（<= 变 <）",
+      "old": "if num(cfg.get(key)) <= 0:",
+      "new": "if num(cfg.get(key)) < 0:",
+      "status": "killed",
+      "exit": 1
+    },
+    {
+      "id": "MUT-02",
+      "description": "移除 ValueError 抛出",
+      "old": "if num(cfg.get(key)) <= 0: raise ValueError(f\"{key} must be > 0\")",
+      "new": "if num(cfg.get(key)) <= 0: return",
+      "status": "killed",
+      "exit": 1
+    },
+    {
+      "id": "MUT-03",
+      "description": "plan 跳过配置校验",
+      "old": "    validate_config(cfg)\n    cutoff=",
+      "new": "    cutoff=",
+      "status": "killed",
+      "exit": 1
+    }
+  ]
+}

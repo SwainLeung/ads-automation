@@ -1,0 +1,24 @@
+{
+  "schema_version": "vibe-delivery-mutants@1.0.0",
+  "target": "src/ads_automation/main.py",
+  "mutants": [
+    {
+      "id": "MUT-01",
+      "description": "允许 budget_cap=0",
+      "old": "if num(cfg.get(key)) <= 0:",
+      "new": "if num(cfg.get(key)) < 0:"
+    },
+    {
+      "id": "MUT-02",
+      "description": "移除 ValueError",
+      "old": "if num(cfg.get(key)) <= 0: raise ValueError(f\"{key} must be > 0\")",
+      "new": "if num(cfg.get(key)) <= 0: return"
+    },
+    {
+      "id": "MUT-03",
+      "description": "plan 跳过校验",
+      "old": "    validate_config(cfg)\n    cutoff=",
+      "new": "    cutoff="
+    }
+  ]
+}

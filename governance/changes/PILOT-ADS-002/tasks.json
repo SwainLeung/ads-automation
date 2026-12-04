@@ -1,0 +1,28 @@
+{
+  "schema_version": "vibe-delivery-tasks@1.0.0",
+  "change_id": "PILOT-ADS-002",
+  "tasks": [
+    {
+      "id": "TASK-01",
+      "req": "REQ-001",
+      "title": "budget_cap 正值校验",
+      "files": [
+        "src/ads_automation/main.py",
+        "tests/test_config_guard.py"
+      ],
+      "test": "test_plan_rejects_non_positive_budget_cap",
+      "depends_on": []
+    },
+    {
+      "id": "TASK-02",
+      "req": "REQ-002",
+      "title": "max_daily_actions 正值校验",
+      "files": [
+        "src/ads_automation/main.py",
+        "tests/test_config_guard.py"
+      ],
+      "test": "test_plan_rejects_non_positive_max_daily_actions",
+      "depends_on": []
+    }
+  ]
+}
